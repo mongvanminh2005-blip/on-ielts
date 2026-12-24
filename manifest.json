@@ -1,0 +1,16 @@
+{
+ "name": "Ôn IELTS",
+ "short_name": "Ôn IELTS",
+ "lang": "vi",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f4f7f8",
+ "theme_color": "#0a6573",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
